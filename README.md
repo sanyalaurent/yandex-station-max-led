@@ -2,7 +2,7 @@
 
 Плеер и конвертер для показа коротких GIF на белой фронтальной матрице Яндекс Станции Макс. Голосовая команда **«Алиса, потряси»** запускает три цикла анимации. Плеер возвращает сохранённый кадр и передаёт управление экраном обратно Алисе.
 
-[Руководство](docs/guide.md) · [Скачать комплект](https://github.com/sanyalaurent/yandex-station-max-led/releases/latest/download/Station-Max-LED.zip) · [Имитация свечения](docs/media/mini-bikini-led.gif) · [Карточка дисплея в проекте 0921](https://github.com/sanyalaurent/yandex-station-max-root-0921/blob/main/docs/led-matrix.md) *(доступ по приглашению)*
+[Руководство](docs/guide.md) · [Скачать комплект](https://github.com/sanyalaurent/yandex-station-max-led/releases/latest/download/Station-Max-LED.zip) · [Имитация свечения](docs/media/mini-bikini-led.gif) · [Проект 0921 · параметры дисплея](https://github.com/sanyalaurent/yandex-station-max-root-0921/blob/main/docs/led-matrix.md)
 
 | Устройство | Экран | Один цикл | Один показ |
 |---|---|---|---|
